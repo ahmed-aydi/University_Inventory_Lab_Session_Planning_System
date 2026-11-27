@@ -1,11 +1,12 @@
 # University Inventory and Lab Session Planning System
 
 An enterprise-grade Power BI dashboard developed for the International Institute of Technology (IIT), Sfax, designed to optimize laboratory session planning, scheduling, and asset tracking across university facilities.
-<img width="1307" height="727" alt="image" src="https://github.com/user-attachments/assets/a8d42a08-5f56-473d-9f20-2202328d7c49" />
 
 ## Project Overview
 
 Managing academic laboratories and equipment across multi-disciplinary departments requires rigorous tracking of physical assets, lab capacity, departmental schedules, and equipment allocation. The University Inventory and Lab Session Planning System integrates relational Excel data sources with an interactive Power BI interface to deliver operational transparency, prevent scheduling conflicts, and improve asset utilization across 11 laboratories and over 500 equipment items.
+
+<img width="1307" height="727" alt="image" src="https://github.com/user-attachments/assets/a8d42a08-5f56-473d-9f20-2202328d7c49" />
 
 
 ## Technical Architecture and Workflow
